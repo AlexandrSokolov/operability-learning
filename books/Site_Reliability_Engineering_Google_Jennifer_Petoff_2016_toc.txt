@@ -1,0 +1,292 @@
+========================================================================
+BOOK:     Site Reliability Engineering:
+          How Google Runs Production Systems
+EDITORS:  Betsy Beyer, Chris Jones, Jennifer Petoff, Niall Richard Murphy
+EDITION:  First Edition, 2016
+========================================================================
+
+TABLE OF CONTENTS
+
+Foreword
+Preface
+
+Part I. Introduction
+
+1. Introduction
+   - The Sysadmin Approach to Service Management
+   - Google's Approach to Service Management: Site Reliability Engineering
+   - Tenets of SRE
+   - The End of the Beginning
+
+2. The Production Environment at Google, from the Viewpoint of an SRE
+   - Hardware
+   - System Software That "Organizes" the Hardware
+   - Other System Software
+   - Our Software Infrastructure
+   - Our Development Environment
+   - Shakespeare: A Sample Service
+
+Part II. Principles
+
+3. Embracing Risk
+   - Managing Risk
+   - Measuring Service Risk
+   - Risk Tolerance of Services
+   - Motivation for Error Budgets
+
+4. Service Level Objectives
+   - Service Level Terminology
+   - Indicators in Practice
+   - Objectives in Practice
+   - Agreements in Practice
+
+5. Eliminating Toil
+   - Toil Defined
+   - Why Less Toil Is Better
+   - What Qualifies as Engineering?
+   - Is Toil Always Bad?
+   - Conclusion
+
+6. Monitoring Distributed Systems
+   - Definitions
+   - Why Monitor?
+   - Setting Reasonable Expectations for Monitoring
+   - Symptoms Versus Causes
+   - Black-Box Versus White-Box
+   - The Four Golden Signals
+   - Worrying About Your Tail (or, Instrumentation and Performance)
+   - Choosing an Appropriate Resolution for Measurements
+   - As Simple as Possible, No Simpler
+   - Tying These Principles Together
+   - Monitoring for the Long Term
+   - Conclusion
+
+7. The Evolution of Automation at Google
+   - The Value of Automation
+   - The Value for Google SRE
+   - The Use Cases for Automation
+   - Automate Yourself Out of a Job: Automate ALL the Things!
+   - Soothing the Pain: Applying Automation to Cluster Turnups
+   - Borg: Birth of the Warehouse-Scale Computer
+   - Reliability Is the Fundamental Feature
+   - Recommendations
+
+8. Release Engineering
+   - The Role of a Release Engineer
+   - Philosophy
+   - Continuous Build and Deployment
+   - Configuration Management
+   - Conclusions
+
+9. Simplicity
+   - System Stability Versus Agility
+   - The Virtue of Boring
+   - I Won't Give Up My Code!
+   - The "Negative Lines of Code" Metric
+   - Minimal APIs
+   - Modularity
+   - Release Simplicity
+   - A Simple Conclusion
+
+Part III. Practices
+
+10. Practical Alerting from Time-Series Data
+    - The Rise of Borgmon
+    - Instrumentation of Applications
+    - Collection of Exported Data
+    - Storage in the Time-Series Arena
+    - Rule Evaluation
+    - Alerting
+    - Sharding the Monitoring Topology
+    - Black-Box Monitoring
+    - Maintaining the Configuration
+    - Ten Years On...
+
+11. Being On-Call
+    - Introduction
+    - Life of an On-Call Engineer
+    - Balanced On-Call
+    - Feeling Safe
+    - Avoiding Inappropriate Operational Load
+    - Conclusions
+
+12. Effective Troubleshooting
+    - Theory
+    - In Practice
+    - Negative Results Are Magic
+    - Case Study
+    - Making Troubleshooting Easier
+    - Conclusion
+
+13. Emergency Response
+    - What to Do When Systems Break
+    - Test-Induced Emergency
+    - Change-Induced Emergency
+    - Process-Induced Emergency
+    - All Problems Have Solutions
+    - Learn from the Past. Don't Repeat It.
+    - Conclusion
+
+14. Managing Incidents
+    - Unmanaged Incidents
+    - The Anatomy of an Unmanaged Incident
+    - Elements of Incident Management Process
+    - A Managed Incident
+    - When to Declare an Incident
+    - In Summary
+
+15. Postmortem Culture: Learning from Failure
+    - Google's Postmortem Philosophy
+    - Collaborate and Share Knowledge
+    - Introducing a Postmortem Culture
+    - Conclusion and Ongoing Improvements
+
+16. Tracking Outages
+    - Escalator
+    - Outalator
+
+17. Testing for Reliability
+    - Types of Software Testing
+    - Creating a Test and Build Environment
+    - Testing at Scale
+    - Conclusion
+
+18. Software Engineering in SRE
+    - Why Is Software Engineering Within SRE Important?
+    - Auxon Case Study: Project Background and Problem Space
+    - Intent-Based Capacity Planning
+    - Fostering Software Engineering in SRE
+    - Conclusions
+
+19. Load Balancing at the Frontend
+    - Power Isn't the Answer
+    - Load Balancing Using DNS
+    - Load Balancing at the Virtual IP Address
+
+20. Load Balancing in the Datacenter
+    - The Ideal Case
+    - Identifying Bad Tasks: Flow Control and Lame Ducks
+    - Limiting the Connections Pool with Subsetting
+    - Load Balancing Policies
+
+21. Handling Overload
+    - The Pitfalls of "Queries per Second"
+    - Per-Customer Limits
+    - Client-Side Throttling
+    - Criticality
+    - Utilization Signals
+    - Handling Overload Errors
+    - Load from Connections
+    - Conclusions
+
+22. Addressing Cascading Failures
+    - Causes of Cascading Failures and Designing to Avoid Them
+    - Preventing Server Overload
+    - Slow Startup and Cold Caching
+    - Triggering Conditions for Cascading Failures
+    - Testing for Cascading Failures
+    - Immediate Steps to Address Cascading Failures
+    - Closing Remarks
+
+23. Managing Critical State: Distributed Consensus for Reliability
+    - Motivating the Use of Consensus: Distributed Systems Coordination Failure
+    - How Distributed Consensus Works
+    - System Architecture Patterns for Distributed Consensus
+    - Distributed Consensus Performance
+    - Deploying Distributed Consensus-Based Systems
+    - Monitoring Distributed Consensus Systems
+    - Conclusion
+
+24. Distributed Periodic Scheduling with Cron
+    - Cron
+    - Cron Jobs and Idempotency
+    - Cron at Large Scale
+    - Building Cron at Google
+    - Summary
+
+25. Data Processing Pipelines
+    - Origin of the Pipeline Design Pattern
+    - Initial Effect of Big Data on the Simple Pipeline Pattern
+    - Challenges with the Periodic Pipeline Pattern
+    - Trouble Caused By Uneven Work Distribution
+    - Drawbacks of Periodic Pipelines in Distributed Environments
+    - Introduction to Google Workflow
+    - Stages of Execution in Workflow
+    - Ensuring Business Continuity
+    - Summary and Concluding Remarks
+
+26. Data Integrity: What You Read Is What You Wrote
+    - Data Integrity's Strict Requirements
+    - Google SRE Objectives in Maintaining Data Integrity and Availability
+    - How Google SRE Faces the Challenges of Data Integrity
+    - Case Studies
+    - General Principles of SRE as Applied to Data Integrity
+    - Conclusion
+
+27. Reliable Product Launches at Scale
+    - Launch Coordination Engineering
+    - Setting Up a Launch Process
+    - Developing a Launch Checklist
+    - Selected Techniques for Reliable Launches
+    - Development of LCE
+    - Conclusion
+
+Part IV. Management
+
+28. Accelerating SREs to On-Call and Beyond
+    - You've Hired Your Next SRE(s), Now What?
+    - Initial Learning Experiences: The Case for Structure Over Chaos
+    - Creating Stellar Reverse Engineers and Improvisational Thinkers
+    - Five Practices for Aspiring On-Callers
+    - On-Call and Beyond: Rites of Passage, and Practicing Continuing Education
+    - Closing Thoughts
+
+29. Dealing with Interrupts
+    - Managing Operational Load
+    - Factors in Determining How Interrupts Are Handled
+    - Imperfect Machines
+
+30. Embedding an SRE to Recover from Operational Overload
+    - Phase 1: Learn the Service and Get Context
+    - Phase 2: Sharing Context
+    - Phase 3: Driving Change
+    - Conclusion
+
+31. Communication and Collaboration in SRE
+    - Communications: Production Meetings
+    - Collaboration within SRE
+    - Case Study of Collaboration in SRE: Viceroy
+    - Collaboration Outside SRE
+    - Case Study: Migrating DFP to F1
+    - Conclusion
+
+32. The Evolving SRE Engagement Model
+    - SRE Engagement: What, How, and Why
+    - The PRR Model
+    - The SRE Engagement Model
+    - Production Readiness Reviews: Simple PRR Model
+    - Evolving the Simple PRR Model: Early Engagement
+    - Evolving Services Development: Frameworks and SRE Platform
+    - Conclusion
+
+Part V. Conclusions
+
+33. Lessons Learned from Other Industries
+    - Meet Our Industry Veterans
+    - Preparedness and Disaster Testing
+    - Postmortem Culture
+    - Automating Away Repetitive Work and Operational Overhead
+    - Structured and Rational Decision Making
+    - Conclusions
+
+34. Conclusion
+
+Appendices
+A. Availability Table
+B. A Collection of Best Practices for Production Services
+C. Example Incident State Document
+D. Example Postmortem
+E. Launch Coordination Checklist
+F. Example Production Meeting Minutes
+Bibliography
+Index

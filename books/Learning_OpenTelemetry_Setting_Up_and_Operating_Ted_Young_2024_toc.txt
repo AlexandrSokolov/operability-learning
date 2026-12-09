@@ -1,0 +1,65 @@
+========================================================================
+BOOK:       Learning OpenTelemetry:
+            Setting Up and Operating a Modern Observability System
+AUTHORS:    Ted Young, Austin Parker
+PUBLISHER:  O'Reilly Media
+EDITION:    First Edition, 2024
+NOTE:       English chapter-by-chapter topic guide & search keywords
+            (non-verbatim overview; exact TOC was not provided)
+========================================================================
+
+CHAPTER-BY-CHAPTER ENGLISH GUIDE
+
+Chapter 1 — Background & Evolution of Observability
+  Focus: History of monitoring and telemetry, limits of fragmented tools,
+         and how logs, metrics, and traces fit into a unified model.
+  Search keywords: monitoring, telemetry, three pillars, observability
+
+Chapter 2 — Rationale for Adopting OpenTelemetry
+  Focus: Production debugging challenges, context propagation concepts,
+         structured semantic telemetry, and vendor-neutral standards.
+  Search keywords: semantic telemetry, context, correlation, open standard
+
+Chapter 3 — Core Concepts of OpenTelemetry
+  Focus: Primary signals (traces, metrics, logs), context propagation layer
+         (trace context / correlation), attributes, resources, semantic
+         conventions for HTTP/SQL/messaging, and the OTLP wire protocol.
+  Search keywords: Context, Attributes, Resources, Semantic Conventions, OTLP
+
+Chapter 4 — System Architecture & Demo Walkthrough
+  Focus: Separation of API vs SDK, library instrumentation, collector-based
+         telemetry pipelines, and debugging latency/bottlenecks using the
+         OpenTelemetry Demo application.
+  Search keywords: API, SDK, telemetry pipeline, OpenTelemetry Demo, performance
+
+Chapter 5 — Application Instrumentation
+  Focus: Auto-instrumentation agents (e.g., Java agent) vs manual SDK setup,
+         TracerProvider / MeterProvider / LoggerProvider lifecycle, resource
+         detectors, writing custom spans/metrics, and client-side notes.
+  Search keywords: TracerProvider, MeterProvider, LoggerProvider, agents, spans
+
+Chapter 6 — Library Instrumentation
+  Focus: Designing shared libraries and frameworks with built-in OTel API
+         support, stability guarantees, and zero-overhead defaults.
+  Search keywords: shared libraries, native instrumentation, compatibility
+
+Chapter 7 — Infrastructure & Platform Telemetry
+  Focus: Collecting telemetry from cloud environments, containers, Kubernetes,
+         serverless setups, and asynchronous messaging/queues (Kafka context
+         propagation and span links).
+  Search keywords: Kubernetes, containers, queues, async, span links, metamonitoring
+
+Chapter 8 — Telemetry Pipelines & Collector Operations
+  Focus: Collector deployment topologies, filtering, head vs tail sampling,
+         OTTL transformations, buffering/backpressure, privacy, security,
+         and controlling telemetry volume/cost.
+  Search keywords: Collector, sampling, tail sampling, OTTL, backpressure
+
+Chapter 9 — Organizational Adoption & Rollout
+  Focus: Rollout strategies across engineering teams, observability in testing,
+         sustainability, emerging trends, and adoption checklists.
+  Search keywords: rollout, adoption, testing, checklist
+
+Appendices — Community & Further Reading
+  Focus: Governance of the OpenTelemetry open-source project and external links.
+  Search keywords: OpenTelemetry project, specification, resources

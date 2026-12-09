@@ -1,0 +1,128 @@
+========================================================================
+BOOK:       Observability Engineering:
+            Achieving Production Excellence
+AUTHORS:    Charity Majors, Liz Fong-Jones, George Miranda
+PUBLISHER:  O'Reilly Media
+EDITION:    First Edition, 2022
+NOTE:       English chapter-by-chapter topic guide & search keywords
+            (non-verbatim overview; exact TOC was not provided)
+========================================================================
+
+CHAPTER-BY-CHAPTER ENGLISH GUIDE
+
+Part I — Introduction & Motivation
+
+  Chapter 1 — Defining Observability
+    Focus: What observability means for software systems, high cardinality
+           and high dimensionality, and contrasts with traditional monitoring.
+    Search keywords: high cardinality, high dimensionality, unknown unknowns
+
+  Chapter 2 — Investigative Debugging vs Dashboard Monitoring
+    Focus: Limits of static dashboards and guesswork during incidents vs
+           iterative, hypothesis-driven exploration.
+    Search keywords: dashboards, reactive monitoring, debugging
+
+  Chapter 3 — Scaling Lessons (Parse Case Study)
+    Focus: Real-world operational evolution at Parse and transitioning away
+           from metrics-only troubleshooting.
+    Search keywords: Parse, scaling, operational practices
+
+  Chapter 4 — Relationship to DevOps, SRE, and Cloud Native
+    Focus: How observability integrates with modern delivery and reliability
+           disciplines.
+    Search keywords: DevOps, SRE, cloud native
+
+Part II — Core Technical Foundations
+
+  Chapter 5 — Structured Wide Events
+    Focus: Why pre-aggregated metrics and unstructured logs lose diagnostic
+           context, and how arbitrarily wide structured events solve this.
+    Search keywords: structured events, wide events, metrics, logs
+
+  Chapter 6 — Distributed Tracing from Events
+    Focus: Linking structured events into spans and traces, trace IDs,
+           parent-child relationships, and adding custom diagnostic fields.
+    Search keywords: distributed tracing, spans, trace ID, custom fields
+
+  Chapter 7 — Instrumentation with OpenTelemetry
+    Focus: Adopting open telemetry standards, starting with auto-instrumentation,
+           enriching spans with domain fields, and exporting data.
+    Search keywords: OpenTelemetry, auto-instrumentation, custom attributes
+
+  Chapter 8 — Exploratory Event Analysis
+    Focus: Systematic root-cause investigation using the Core Analysis Loop,
+           automating outlier comparisons, and limits of black-box AIOps.
+    Search keywords: Core Analysis Loop, first principles, AIOps
+
+  Chapter 9 — Combining Monitoring and Observability
+    Focus: Where traditional infrastructure monitoring still fits alongside
+           event-based observability.
+    Search keywords: infrastructure monitoring, telemetry coexistence
+
+Part III — Team Practices & SLOs
+
+  Chapter 10 — Team Adoption Practices
+    Focus: Starting from concrete operational pain points, incremental
+           instrumentation, and leveraging existing tooling.
+    Search keywords: adoption, pain points, iterative instrumentation
+
+  Chapter 11 — Observability-Driven Development (ODD)
+    Focus: Using production telemetry during development, shifting left,
+           and speeding up release verification.
+    Search keywords: observability-driven development, shift left, CI/CD
+
+  Chapter 12 — Service Level Objectives for Reliability
+    Focus: Moving away from noisy threshold alerts toward customer-facing
+           SLIs and SLOs to reduce alert fatigue.
+    Search keywords: SLI, SLO, alert fatigue, error budget
+
+  Chapter 13 — Alerting & Debugging with Burn Rates
+    Focus: Sliding time windows, predictive burn-rate alerts, and using
+           event-based SLO data vs time-series metrics.
+    Search keywords: burn alerts, sliding window, lookahead, SLO alerting
+
+  Chapter 14 — Telemetry in the Software Supply Chain
+    Focus: Case study on instrumenting build/deploy pipelines, shared
+           libraries, and actionable delivery alerts (Slack example).
+    Search keywords: supply chain, Slack, build pipeline, deploy
+
+Part IV — Architecture & Operations at Scale
+
+  Chapter 15 — Build vs Buy Trade-Offs
+    Focus: Evaluating engineering cost, maintenance burden, and ROI of
+           building in-house observability vs using commercial platforms.
+    Search keywords: build versus buy, ROI, total cost
+
+  Chapter 16 — High-Cardinality Data Storage
+    Focus: Storage engine requirements, limitations of time-series databases,
+           columnar formats, and parallel querying at scale.
+    Search keywords: TSDB, columnar storage, high cardinality, query engine
+
+  Chapter 17 — Sampling Strategies
+    Focus: Balancing cost and fidelity using static, dynamic, key-based,
+           head-based, and tail-based sampling techniques.
+    Search keywords: sampling, dynamic sampling, head sampling, tail sampling
+
+  Chapter 18 — Telemetry Pipelines
+    Focus: Routing, buffering, filtering, transforming, and managing data
+           quality in large-scale telemetry pipelines.
+    Search keywords: telemetry pipeline, routing, buffering, transformation
+
+Part V — Culture & Maturity
+
+  Chapter 19 — Building the Business Case
+    Focus: Justifying observability investments reactively and proactively.
+    Search keywords: business case, tooling evaluation
+
+  Chapter 20 — Cross-Functional Stakeholders
+    Focus: How support, product, and business teams use observability data
+           and how it differs from BI analytics.
+    Search keywords: stakeholders, customer support, BI tools
+
+  Chapter 21 — Observability Maturity Model
+    Focus: Assessing organizational capabilities across core engineering areas.
+    Search keywords: Observability Maturity Model, capabilities
+
+  Chapter 22 — Future Outlook & Resources
+    Focus: Industry trajectory and pointers for further study.
+    Search keywords: future, resources
